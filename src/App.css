@@ -1,0 +1,42 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app__main {
+  margin-left: var(--sidebar-width);
+  margin-top: var(--header-height);
+  min-height: calc(100vh - var(--header-height));
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-page);
+}
+
+.app__content {
+  padding: 8px 16px 24px;
+  flex: 1;
+}
+
+.app__loading,
+.orders-page__loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  font-size: 0.9375rem;
+  color: var(--text-muted);
+  background: var(--bg-surface);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .app__main {
+    margin-left: 0;
+    padding-bottom: var(--bottom-nav-height);
+  }
+
+  .app__content {
+    padding: 4px 8px calc(var(--bottom-nav-height) + 16px);
+  }
+}

@@ -1,0 +1,282 @@
+.address-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: addrFadeIn 0.2s ease;
+}
+
+.address-modal {
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  width: 520px;
+  max-width: 92vw;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: var(--shadow-lg);
+  animation: addrSlideUp 0.25s ease;
+}
+
+.address-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px 0;
+}
+
+.address-modal__title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.address-modal__close {
+  padding: 6px;
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+  transition: var(--transition-fast);
+}
+
+.address-modal__close:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.address-modal__body {
+  padding: 20px 24px;
+}
+
+.address-modal__gps-banner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  background: rgba(41, 182, 246, 0.08);
+  border: 1px solid rgba(41, 182, 246, 0.2);
+  border-radius: var(--radius-md);
+  margin-bottom: 20px;
+}
+
+.address-modal__gps-icon {
+  color: var(--accent-info);
+  flex-shrink: 0;
+}
+
+.address-modal__gps-text {
+  flex: 1;
+}
+
+.address-modal__gps-text strong {
+  display: block;
+  font-size: 13px;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+}
+
+.address-modal__gps-text span {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.address-modal__gps-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  background: var(--accent-info);
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: var(--transition-fast);
+}
+
+.address-modal__gps-btn:hover {
+  background: #0288d1;
+}
+
+.address-modal__gps-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.address-modal__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.address-modal__row--3 {
+  grid-template-columns: 2fr 1fr 1fr;
+}
+
+.address-modal__group {
+  margin-bottom: 14px;
+}
+
+.address-modal__label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 5px;
+}
+
+.address-modal__input {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  transition: var(--transition-fast);
+  font-family: inherit;
+}
+
+.address-modal__input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-surface);
+}
+
+.address-modal__input::placeholder {
+  color: var(--text-muted);
+}
+
+/* Landmarks section */
+.address-modal__landmarks {
+  margin-top: 4px;
+  padding: 16px;
+  background: rgba(251, 140, 0, 0.05);
+  border: 1px dashed rgba(251, 140, 0, 0.3);
+  border-radius: var(--radius-md);
+}
+
+.address-modal__landmarks-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent-warning);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.address-modal__textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  transition: var(--transition-fast);
+  font-family: inherit;
+  resize: vertical;
+  min-height: 64px;
+  line-height: 1.4;
+}
+
+.address-modal__textarea:focus {
+  outline: none;
+  border-color: var(--accent-warning);
+  box-shadow: 0 0 0 3px rgba(251, 140, 0, 0.1);
+}
+
+.address-modal__landmarks-examples {
+  margin-top: 8px;
+  font-size: 11px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* Notes */
+.address-modal__notes-label {
+  color: var(--text-secondary);
+}
+
+/* Footer */
+.address-modal__footer {
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px 20px;
+  border-top: 1px solid var(--border-light);
+}
+
+.address-modal__maps-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: var(--transition-fast);
+}
+
+.address-modal__maps-link:hover {
+  border-color: #4285f4;
+  color: #4285f4;
+  background: rgba(66, 133, 244, 0.05);
+}
+
+.address-modal__actions {
+  display: flex;
+  gap: 8px;
+}
+
+.address-modal__btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 18px;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  font-weight: 500;
+  transition: var(--transition-fast);
+}
+
+.address-modal__btn--outline {
+  border: 1px solid var(--border-light);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+}
+
+.address-modal__btn--outline:hover {
+  border-color: var(--primary);
+  color: var(--text-primary);
+}
+
+.address-modal__btn--primary {
+  background: var(--primary);
+  color: var(--text-white);
+}
+
+.address-modal__btn--primary:hover {
+  background: var(--primary-dark);
+}
+
+@keyframes addrFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes addrSlideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}

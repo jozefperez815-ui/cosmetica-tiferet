@@ -1,0 +1,180 @@
+/* src/components/Orders/PrintableTicket.css */
+
+.printable-ticket {
+  display: none; /* Oculto por defecto en pantalla */
+  width: 80mm; /* Ancho estándar de ticketera */
+  margin: 0 auto;
+  font-family: 'Courier New', Courier, monospace;
+  color: #000;
+  font-size: 12px;
+  line-height: 1.2;
+  background: white;
+  padding: 10px;
+}
+
+@media print {
+  @page {
+    margin: 0;
+  }
+
+  body * {
+    visibility: hidden;
+  }
+  
+  #printable-ticket-container,
+  #printable-ticket-container * {
+    visibility: visible;
+  }
+
+  #printable-ticket-container {
+    position: static; /* Let it dictate the height of the document naturally */
+    display: block;
+    width: 80mm;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Prevent blank pages by safely hiding main app containers that push the page height */
+  .history-page > *:not(#printable-ticket-container),
+  .orders-page > *:not(#printable-ticket-container),
+  .sidebar,
+  .app-header {
+    display: none !important;
+  }
+
+  /* Collapse any remaining body height and prevent clipping */
+  html, body, #root, .app, .app__main, .history-page, .orders-page {
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important; /* Critical: prevents the ticket from being clipped */
+  }
+
+  .printable-ticket {
+    display: block !important;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+.pt-header {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.pt-business-name {
+  font-size: 24px;
+  font-weight: 800;
+  margin: 0 0 4px 0;
+  text-align: center;
+}
+
+.pt-business-address {
+  font-size: 11px;
+  margin: 0;
+  text-align: center;
+}
+
+.pt-divider {
+  text-align: center;
+  margin: 4px 0;
+  font-size: 14px;
+  letter-spacing: 2px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.pt-meta {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.pt-date {
+  font-size: 11px;
+  margin: 0 0 4px 0;
+}
+
+.pt-order-title {
+  margin: 4px 0;
+  font-size: 26px;
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+.pt-reference {
+  font-size: 11px;
+  margin: 2px 0;
+}
+
+.pt-customer {
+  text-align: center;
+}
+
+.pt-customer p {
+  margin: 0 0 2px 0;
+  font-size: 12px;
+}
+
+.pt-items-list {
+  margin: 5px 0;
+}
+
+.pt-item-row {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 800;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+
+.pt-item-modifier {
+  font-weight: 600;
+  font-size: 11px;
+  padding-left: 10px;
+}
+
+.pt-item-name {
+  flex: 1;
+}
+
+.pt-item-price {
+  white-space: nowrap;
+  margin-left: 10px;
+}
+
+.pt-totals {
+  margin: 5px 0;
+}
+
+.pt-total-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2px;
+  font-weight: 800;
+  font-size: 12px;
+}
+
+.pt-total-final {
+  font-size: 14px;
+}
+
+.pt-payment-info {
+  margin: 8px 0;
+  text-align: center;
+}
+
+.pt-payment-info p {
+  margin: 0 0 2px 0;
+}
+
+.pt-footer {
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+.pt-footer p {
+  margin: 0;
+}

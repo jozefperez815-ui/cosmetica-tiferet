@@ -1,0 +1,105 @@
+.marketing-page { display: flex; flex-direction: column; height: 100%; background: #f4f4f5; overflow-y: auto; padding: 24px; }
+.marketing-page__header { display: flex; justify-content: space-between; align-items: flex-start; max-width: 900px; margin: 0 auto 24px; width: 100%; }
+.marketing-page__title { font-size: 24px; font-weight: 800; color: #18181b; margin: 0 0 4px; }
+.marketing-page__subtitle { font-size: 14px; color: #71717a; margin: 0; }
+.marketing-page__content { display: flex; flex-direction: column; gap: 20px; max-width: 900px; margin: 0 auto; width: 100%; }
+
+/* Stats */
+.marketing-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; }
+.marketing-stat-card { background: #fff; border-radius: 12px; padding: 20px; display: flex; align-items: center; gap: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); border: 1px solid #e4e4e7; }
+.marketing-stat-card__icon { width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.marketing-stat-card__info { display: flex; flex-direction: column; }
+.marketing-stat-card__value { font-size: 22px; font-weight: 800; color: #18181b; }
+.marketing-stat-card__label { font-size: 12px; color: #71717a; font-weight: 500; }
+
+/* Cards */
+.marketing-card { background: #fff; border-radius: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); border: 1px solid #e4e4e7; overflow: hidden; }
+.marketing-card--highlight { border-color: #a1a1aa; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+.marketing-card__header { display: flex; align-items: center; gap: 10px; padding: 20px 24px; border-bottom: 1px solid #f4f4f5; font-size: 16px; font-weight: 700; color: #18181b; }
+.marketing-card__header h2 { margin: 0; font-size: 16px; font-weight: 700; flex: 1; }
+.marketing-card__body { padding: 24px; }
+.marketing-card__action-btn { display: flex; align-items: center; gap: 6px; padding: 6px 14px; background: #18181b; color: #fff; border: none; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+.marketing-card__action-btn:hover { background: #27272a; }
+
+/* Fields */
+.marketing-field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+.marketing-field label { font-size: 13px; font-weight: 600; color: #3f3f46; }
+.marketing-field__hint { font-size: 12px; color: #a1a1aa; }
+.marketing-input { padding: 10px 14px; border: 1.5px solid #e4e4e7; border-radius: 8px; font-size: 14px; color: #18181b; transition: border-color 0.2s; font-family: inherit; background: #fff; }
+.marketing-input:focus { outline: none; border-color: #18181b; }
+.marketing-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 640px) { .marketing-form-grid { grid-template-columns: 1fr; } }
+.marketing-form-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 8px; padding-top: 16px; border-top: 1px solid #f4f4f5; }
+
+/* Buttons */
+.marketing-primary-btn { display: flex; align-items: center; gap: 6px; padding: 10px 20px; background: #18181b; color: #fff; border: none; border-radius: 10px; font-size: 14px; font-weight: 700; cursor: pointer; transition: all 0.2s; }
+.marketing-primary-btn:hover { background: #27272a; transform: translateY(-1px); box-shadow: 0 4px 12px rgba(24,24,27,0.15); }
+.marketing-secondary-btn { padding: 10px 20px; background: #fff; color: #3f3f46; border: 1.5px solid #e4e4e7; border-radius: 10px; font-size: 14px; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+.marketing-secondary-btn:hover { background: #f4f4f5; }
+
+/* Type toggle */
+.marketing-type-toggle { display: flex; gap: 8px; }
+.marketing-type-btn { display: flex; align-items: center; gap: 6px; padding: 8px 16px; border: 1.5px solid #e4e4e7; border-radius: 8px; background: #fff; color: #71717a; font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+.marketing-type-btn.active { border-color: #18181b; background: #18181b; color: #fff; }
+
+/* Rewards list */
+.marketing-rewards-list { display: flex; flex-direction: column; gap: 10px; }
+.marketing-reward-item { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; border: 1px solid #e4e4e7; border-radius: 10px; transition: all 0.2s; }
+.marketing-reward-item:hover { border-color: #a1a1aa; }
+.marketing-reward-item--inactive { opacity: 0.5; }
+.marketing-reward-item__info { display: flex; flex-direction: column; gap: 2px; }
+.marketing-reward-item__name { font-size: 14px; font-weight: 600; color: #18181b; }
+.marketing-reward-item__points { font-size: 12px; color: #71717a; font-weight: 500; }
+.marketing-reward-item__actions { display: flex; align-items: center; gap: 10px; }
+
+/* Icon buttons */
+.marketing-icon-btn { width: 30px; height: 30px; border-radius: 6px; border: 1px solid #e4e4e7; background: #fff; color: #71717a; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.2s; }
+.marketing-icon-btn:hover { background: #f4f4f5; color: #18181b; }
+.marketing-icon-btn--danger:hover { background: #fef2f2; color: #ef4444; border-color: #fecaca; }
+
+/* Mini switch */
+.marketing-mini-switch { position: relative; display: inline-block; width: 32px; height: 18px; }
+.marketing-mini-switch input { opacity: 0; width: 0; height: 0; }
+.marketing-mini-switch-slider { position: absolute; cursor: pointer; inset: 0; background: #d4d4d8; border-radius: 18px; transition: 0.3s; }
+.marketing-mini-switch-slider:before { content: ""; position: absolute; height: 14px; width: 14px; left: 2px; bottom: 2px; background: white; border-radius: 50%; transition: 0.3s; }
+.marketing-mini-switch input:checked + .marketing-mini-switch-slider { background: #18181b; }
+.marketing-mini-switch input:checked + .marketing-mini-switch-slider:before { transform: translateX(14px); }
+
+/* Main switch */
+.marketing-switch { display: flex; align-items: center; gap: 10px; }
+.marketing-switch input { opacity: 0; width: 0; height: 0; position: absolute; }
+.marketing-switch-slider { position: relative; display: inline-block; width: 44px; height: 24px; background: #d4d4d8; border-radius: 24px; cursor: pointer; transition: 0.3s; }
+.marketing-switch-slider:before { content: ""; position: absolute; height: 20px; width: 20px; left: 2px; bottom: 2px; background: white; border-radius: 50%; transition: 0.3s; }
+.marketing-switch input:checked + .marketing-switch-slider { background: #18181b; }
+.marketing-switch input:checked + .marketing-switch-slider:before { transform: translateX(20px); }
+.marketing-switch-label { font-size: 14px; font-weight: 600; color: #3f3f46; }
+
+/* Codes table */
+.marketing-codes-table { width: 100%; }
+.marketing-codes-table__header { display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr 1fr 1fr 1fr; gap: 8px; padding: 12px 24px; background: #fafafa; border-bottom: 1px solid #e4e4e7; font-size: 12px; font-weight: 600; color: #71717a; text-transform: uppercase; letter-spacing: 0.5px; }
+.marketing-codes-table__row { display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr 1fr 1fr 1fr; gap: 8px; padding: 14px 24px; border-bottom: 1px solid #f4f4f5; align-items: center; font-size: 14px; color: #3f3f46; transition: background 0.15s; }
+.marketing-codes-table__row:hover { background: #fafafa; }
+.marketing-codes-table__row--inactive { opacity: 0.5; }
+.marketing-codes-table__row:last-child { border-bottom: none; }
+.marketing-codes-table__code { display: flex; align-items: center; gap: 8px; }
+.marketing-codes-table__code code { background: #f4f4f5; padding: 4px 10px; border-radius: 6px; font-size: 13px; font-weight: 700; color: #18181b; letter-spacing: 0.5px; }
+.marketing-codes-table__discount { font-weight: 700; color: #18181b; }
+.marketing-codes-table__actions { display: flex; align-items: center; gap: 8px; }
+
+.marketing-copy-btn { width: 24px; height: 24px; border-radius: 4px; border: none; background: transparent; color: #a1a1aa; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.2s; }
+.marketing-copy-btn:hover { color: #18181b; background: #f4f4f5; }
+
+/* Usage bar */
+.marketing-usage-bar { display: inline-block; width: 60px; height: 6px; background: #e4e4e7; border-radius: 3px; overflow: hidden; vertical-align: middle; margin-right: 6px; }
+.marketing-usage-bar__fill { display: block; height: 100%; background: #18181b; border-radius: 3px; transition: width 0.3s; }
+.marketing-usage-text { font-size: 12px; color: #71717a; }
+
+/* Status badge */
+.marketing-status-badge { padding: 3px 10px; border-radius: 12px; font-size: 11px; font-weight: 700; }
+.marketing-status-badge--active { background: #ecfdf5; color: #059669; }
+.marketing-status-badge--inactive { background: #f4f4f5; color: #a1a1aa; }
+
+@media (max-width: 768px) {
+  .marketing-codes-table__header { display: none; }
+  .marketing-codes-table__row { grid-template-columns: 1fr 1fr; gap: 6px; padding: 12px 16px; }
+}

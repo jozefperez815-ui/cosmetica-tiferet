@@ -1,0 +1,210 @@
+.product-item {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+  overflow: hidden;
+  transition: all var(--transition-fast);
+  box-shadow: var(--shadow-sm);
+  position: relative;
+}
+
+.product-item:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-hover);
+  transform: translateY(-2px);
+}
+
+.product-item__thumb {
+  width: 100%;
+  height: 180px;
+  background: rgba(0, 0, 0, 0.03);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-item__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-item__no-image {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.product-item__actions-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.5), transparent);
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.product-item:hover .product-item__actions-overlay {
+  opacity: 1;
+}
+
+.product-item__drag-handle {
+  color: white;
+  cursor: grab;
+  padding: 4px;
+}
+
+.product-item__drag-dots {
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.product-item__actions-right {
+  display: flex;
+  gap: 4px;
+}
+
+.product-item__visibility,
+.product-item__menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  color: white;
+  background: rgba(0,0,0,0.3);
+  backdrop-filter: blur(4px);
+  transition: all var(--transition-fast);
+  border: none;
+  cursor: pointer;
+}
+
+.product-item__visibility:hover,
+.product-item__menu:hover {
+  background: rgba(0,0,0,0.6);
+}
+
+.product-item__visibility--hidden {
+  color: #f87171;
+}
+
+.product-item__content {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  flex: 1;
+  gap: 12px;
+}
+
+.product-item__info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.product-item__name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+.product-item__desc {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.product-item__footer {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-light);
+}
+
+.product-item__price {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.product-item__edit {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: var(--bg-hover);
+  border: none;
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.product-item__edit:hover {
+  background: var(--border-light);
+}
+
+.product-item__menu-wrapper {
+  position: relative;
+}
+
+.product-item__dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 4px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  padding: 4px;
+  min-width: 140px;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-item__dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  font-size: 0.875rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  border: none;
+  background: none;
+  text-align: left;
+  width: 100%;
+}
+
+.product-item__dropdown-item:hover {
+  background: var(--bg-hover);
+}
+
+.product-item__dropdown-item--danger {
+  color: var(--accent-danger);
+}
+
+.product-item__dropdown-item--danger:hover {
+  background: rgba(239, 68, 68, 0.1);
+}

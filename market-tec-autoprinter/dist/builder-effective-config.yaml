@@ -1,0 +1,10 @@
+directories:
+  output: dist
+  buildResources: build
+appId: com.markettec.autoprinter
+productName: Market-Tec AutoPrinter
+win:
+  target:
+    - nsis
+files: []
+electronVersion: 42.4.0

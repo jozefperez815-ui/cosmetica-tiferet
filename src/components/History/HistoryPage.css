@@ -1,0 +1,433 @@
+.history-page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #f1f2f5;
+}
+
+/* Header principal */
+.history-page__header {
+  padding: 16px 24px;
+  background-color: #fff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.history-page__title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0 0 16px 0;
+}
+
+/* Toolbar de controles (Calendario, Botones) */
+.history-page__toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.history-page__date-filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.history-page__date-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  background-color: #fff;
+  font-size: 14px;
+  color: #475569;
+  cursor: pointer;
+}
+
+/* ─── Date Preset Dropdown ─── */
+.history-date-preset {
+  position: relative;
+}
+
+.history-date-preset__trigger {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background-color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.history-date-preset__trigger:hover {
+  background-color: #f8fafc;
+  border-color: #94a3b8;
+}
+
+.history-date-preset__trigger svg:last-child {
+  transition: transform 0.2s;
+}
+
+.history-date-preset__chevron--open {
+  transform: rotate(180deg);
+}
+
+.history-date-preset__dropdown {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  min-width: 180px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+  overflow: hidden;
+  animation: fadeIn 0.15s ease-out;
+}
+
+.history-date-preset__option {
+  display: block;
+  width: 100%;
+  padding: 10px 16px;
+  border: none;
+  background: none;
+  font-size: 13px;
+  font-weight: 500;
+  color: #475569;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.15s;
+}
+
+.history-date-preset__option:hover {
+  background-color: #f1f5f9;
+}
+
+.history-date-preset__option--active {
+  color: #1877f2;
+  font-weight: 600;
+  background-color: #eff6ff;
+}
+
+.history-date-preset__option + .history-date-preset__option {
+  border-top: 1px solid #f1f5f9;
+}
+
+.history-date-preset__range-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #64748b;
+  padding: 0 4px;
+}
+
+.history-page__date-control--text {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.history-page__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.history-page__icon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+  background-color: #fff;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.history-page__icon-btn:hover {
+  background-color: #f8fafc;
+}
+
+.history-page__icon-btn--whatsapp {
+  width: auto;
+  padding: 0 12px;
+  gap: 8px;
+  background-color: #25D366;
+  border-color: #25D366;
+  color: #fff;
+  font-weight: 600;
+}
+
+.history-page__icon-btn--whatsapp:hover {
+  background-color: #20bd5a;
+}
+
+.history-page__icon-btn--excel {
+  color: #10b981;
+}
+
+/* Sub-header de filtros y resumen */
+.history-page__subheader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  background-color: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.history-page__status-filters {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.history-page__filter-icon {
+  color: #94a3b8;
+  margin-right: 8px;
+}
+
+.history-page__pill {
+  padding: 6px 16px;
+  border-radius: 20px;
+  border: 1px solid #cbd5e1;
+  background-color: #fff;
+  font-size: 13px;
+  color: #475569;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.history-page__pill:hover {
+  background-color: #f1f5f9;
+}
+
+.history-page__pill--active {
+  background-color: #f1f5f9;
+  border-color: #475569;
+  color: #1e293b;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.history-search__input:focus {
+  border-color: #18181B;
+  box-shadow: 0 0 0 3px rgba(24, 24, 27, 0.1);
+}
+
+.history-page__summary {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.history-page__summary-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background-color: #1877f2;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.history-page__summary-btn:hover {
+  background-color: #166fe5;
+}
+
+.history-page__summary-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.history-page__summary-info strong {
+  color: #1e293b;
+  font-weight: 700;
+}
+
+.history-page__summary-eye {
+  color: #64748b;
+  cursor: pointer;
+}
+
+/* Contenedor de la Tabla */
+.history-page__content {
+  flex: 1;
+  overflow: auto;
+  background-color: #fff;
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.history-table th {
+  padding: 16px 24px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.history-table td {
+  padding: 16px 24px;
+  font-size: 14px;
+  color: #334155;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+}
+
+.history-table tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+/* Badges y elementos de las celdas */
+.history-cell-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.history-cell-status-num {
+  font-weight: 600;
+  color: #64748b;
+}
+
+.history-cell__icon {
+  color: #64748b;
+}
+
+.history-badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.history-badge--light-red {
+  background-color: #fee2e2;
+  color: #ef4444;
+}
+
+.history-badge--outline {
+  border: 1px solid #cbd5e1;
+  background-color: #fff;
+  color: #475569;
+}
+
+.history-badge--orange {
+  background-color: #ffedd5;
+  color: #ea580c;
+}
+
+.history-pagination__btn:hover:not(:disabled) {
+  background-color: #f4f4f5;
+  color: #18181B;
+}
+
+.history-badge--blue {
+  background-color: #dbeafe;
+  color: #2563eb;
+}
+
+.history-badge--green {
+  background-color: #dcfce3;
+  color: #16a34a;
+}
+
+/* Celda de fecha con saltos */
+.history-cell-date {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.history-cell-date__row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Celda Cliente con icono opcional */
+.history-cell-client {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.history-cell-total {
+  font-weight: 600;
+}
+
+.history-cell-total--strike {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+/* Footer / Paginado */
+.history-page__footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background-color: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+  gap: 16px;
+  font-size: 14px;
+  color: #475569;
+}
+
+.history-page__pagination-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #cbd5e1;
+}
+
+.history-page__pagination-controls button {
+  background: none;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+.history-page__pagination-controls button:hover {
+  color: #475569;
+}
+
+.history-page__select {
+  padding: 4px 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  background-color: #fff;
+  font-size: 14px;
+  outline: none;
+}

@@ -1,0 +1,62 @@
+.ReloadPrompt-container {
+  padding: 0;
+  margin: 0;
+  width: 0;
+  height: 0;
+}
+
+.ReloadPrompt-toast {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  margin: 16px;
+  padding: 16px;
+  border-radius: 8px;
+  z-index: 9999;
+  outline: 1px solid var(--border-color);
+  background-color: var(--bg-color);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 320px;
+  color: var(--text-primary);
+}
+
+.ReloadPrompt-message {
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+.ReloadPrompt-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.ReloadPrompt-toast-button {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.ReloadPrompt-toast-button:hover {
+  opacity: 0.9;
+}
+
+.ReloadPrompt-toast-button.close-btn {
+  background-color: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--border-color);
+}
+
+.ReloadPrompt-toast-button.close-btn:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}

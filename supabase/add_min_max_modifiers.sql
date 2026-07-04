@@ -1,0 +1,3 @@
+ALTER TABLE public.modifier_categories 
+ADD COLUMN IF NOT EXISTS min_selection INTEGER DEFAULT 1,
+ADD COLUMN IF NOT EXISTS max_selection INTEGER DEFAULT 1;

@@ -1,0 +1,39 @@
+.order-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.order-empty__icon {
+  color: var(--primary);
+  opacity: 0.6;
+}
+
+.order-empty__text {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.order-empty__btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 28px;
+  background: var(--primary);
+  color: white;
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background var(--transition-fast);
+  cursor: pointer;
+  border: none;
+}
+
+.order-empty__btn:hover {
+  background: var(--primary-dark);
+}

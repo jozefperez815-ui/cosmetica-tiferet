@@ -1,0 +1,123 @@
+.print-queue-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  backdrop-filter: blur(2px);
+}
+
+.print-queue-modal {
+  background-color: var(--bg-primary, #ffffff);
+  border-radius: 8px;
+  width: 90%;
+  max-width: 450px;
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  color: var(--text-primary, #1f2937);
+}
+
+.print-queue-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-color, #e5e7eb);
+}
+
+.print-queue-header h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.print-queue-close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-secondary, #6b7280);
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+}
+
+.print-queue-close:hover {
+  background-color: var(--bg-secondary, #f3f4f6);
+}
+
+.print-queue-content {
+  padding: 16px 20px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.print-queue-empty {
+  text-align: center;
+  color: var(--text-secondary, #6b7280);
+  padding: 20px 0;
+}
+
+.print-queue-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.print-queue-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background-color: var(--bg-secondary, #f9fafb);
+  border: 1px solid var(--border-color, #e5e7eb);
+  border-radius: 6px;
+}
+
+.print-queue-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.print-queue-info strong {
+  font-size: 0.95rem;
+}
+
+.print-queue-date {
+  font-size: 0.8rem;
+  color: var(--text-secondary, #6b7280);
+}
+
+.print-queue-printer {
+  font-size: 0.8rem;
+  color: var(--primary-color, #3b82f6);
+  font-weight: 500;
+}
+
+.print-queue-delete-btn {
+  background: none;
+  border: none;
+  color: #ef4444;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.print-queue-delete-btn:hover {
+  background-color: rgba(239, 68, 68, 0.1);
+}
+
+.print-queue-footer {
+  padding: 16px 20px;
+  border-top: 1px solid var(--border-color, #e5e7eb);
+}
